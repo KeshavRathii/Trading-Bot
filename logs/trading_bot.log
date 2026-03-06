@@ -1,0 +1,4 @@
+2026-03-02 16:23:08,700 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-03-02 16:23:08,700 | ERROR | API Secret required for private endpoints
+2026-03-02 16:23:21,166 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0, 'timeInForce': 'GTC'}
+2026-03-02 16:23:21,166 | ERROR | API Secret required for private endpoints
